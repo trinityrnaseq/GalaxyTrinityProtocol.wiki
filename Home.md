@@ -1,12 +1,32 @@
-#### Welcome to the protocol for Trinity RNA seq Analysis in Galaxy  
+## Welcome to the protocol for Trinity RNA-seq Analysis in Galaxy  
 
-Here we have put together the stepwise protocol for trinity RNA seq analysis in Galaxy instance. 
+Here we have put together the stepwise protocol for trinity RNA-seq analysis in Galaxy instance. The steps are as follows:
 
-## To download the 
+#### To install the tool in local galaxy:
+Go to https://toolshed.g2.bx.psu.edu/ and log in as the admin. Search for ‘trinityrnaseq_protocol’ and install the tool by right clicking it.
+
+#### Trinity RNA-seq analysis:
+Go to your galaxy local host, you should see ‘trinityrnaseq_protocol’ there.
+
+##### Upload the data:
+Under the Get data option> add the data using Upload file
 
 
+##### Join the data:
+To generate a reference assembly that we can later use for analyzing differential expression, first combine the read data sets for the different conditions together into a single target for Trinity assembly.  Combine the left reads and the right reads of the paired ends separately like so:
 
+Under the ‘trinityrnaseq_protocol’ tool> use ‘Concatenate Datasets’ to join the datasets as follows:
 
+Join Sp_ds.left.fq, Sp_hs.left.fq, Sp_log.left.fq, Sp_plat.left.fq, by hitting 'add new dataset' and then hitting execute.
+Do the same for Right datasets as well. 
 
+##### De novo assembly of reads using Trinity:
+Use All left.fq as Left reads, and All Right.fq as Right reads and execute
 
+Just look at the top few lines of the assembled transcript fasta file, from the view panel:
+
+##### Abundance estimation using RSEM:
+This step uses the trinity assembly generated in the last step. Put this in the 'transcript_fasta' option and put the reads in the strand reads option.
+
+Once finished, RSEM will have generated two files: Gene counts and isoform counts. 
 
