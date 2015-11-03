@@ -30,3 +30,17 @@ This step uses the trinity assembly generated in the last step. Put this in the 
 
 Once finished, RSEM will have generated two files: Gene counts and isoform counts. 
 
+Run RSEM on each of the remaining three samples
+
+##### Differential Expression Using EdgeR:
+To run edgeR and identify differentially expressed transcripts, we first need to combine the RSEM-computed isoform fragment counts into a matrix file like so:
+
+Now, we can run differential expression using EdgeR:
+
+Examine the contents by clicking the download panel. This downloaded folder should contain both the MA and Volcano plots based on these data.
+
+##### Extracting differentially expressed transcripts and generating heatmaps:
+Extract those differentially expressed (DE) transcripts that are at least 4-fold differentially expressed at a significance of <= 0.001 in any of the pairwise sample comparisons:
+
+
+This will generate four files, ‘matrix file’, ‘sample_correlation_matrix’, ‘sample_correlation_matrix_pdf’, and ‘heatmap’. To view them, click on the view panel.
