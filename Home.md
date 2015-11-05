@@ -7,6 +7,9 @@ Go to https://toolshed.g2.bx.psu.edu/ and log in as the admin. Search for ‘tri
 
 ![figure 1](/Documents/Bioinformatics/Galaxy_Trinity/0a.tiff)
 
+![figure 1](https://picasaweb.google.com/116459947558581353085/November4201502)
+
+
 
  
 
