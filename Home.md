@@ -14,6 +14,7 @@ Go to your galaxy local host, you should see ‘trinityrnaseq_protocol’ there.
 ##### Upload the data:
 Under the Get data option> add the data using Upload file
 
+![Figure 2](https://github-cloud.s3.amazonaws.com/assets%2F10853956%2F10957985%2F788c1012-8337-11e5-9e7c-708ee73061a5.png)
 
 ##### Join the data:
 To generate a reference assembly that we can later use for analyzing differential expression, first combine the read data sets for the different conditions together into a single target for Trinity assembly.  Combine the left reads and the right reads of the paired ends separately like so:
