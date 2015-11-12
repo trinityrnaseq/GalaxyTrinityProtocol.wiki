@@ -34,16 +34,24 @@ Join Sp_ds.left.fq, Sp_hs.left.fq, Sp_log.left.fq, Sp_plat.left.fq, by hitting '
 
 ![Figure 5](https://cloud.githubusercontent.com/assets/10853956/11131297/08c213cc-8958-11e5-80bc-fd794f1aec2f.jpg)
 
-Now, rename the file to All_left.fq by clicking the edit attribute (pencil) in the output dataset. 
+Now, rename the file to All_left.fq by clicking the edit attribute (pencil) in the output in history tab. 
 
 ![figure 6](https://cloud.githubusercontent.com/assets/10853956/11131491/efd2c9c8-8958-11e5-875a-d55e5bd175a7.jpg) 
 
 Do the same for Right datasets as well. 
 
 ##### De novo assembly of reads using Trinity:
-Use All left.fq as Left reads, and All Right.fq as Right reads and execute
+To run the trinity, use All_left.fq as Left reads and All_Right.fq as Right reads and then execute
 
-Just look at the top few lines of the assembled transcript fasta file, from the view panel:
+![figure 7](https://cloud.githubusercontent.com/assets/10853956/11133354/5e64f3a2-8963-11e5-8efd-9cb59aa036b1.jpg)
+
+This will generate two files: 
+1) Trinity on data: Assembled transcripts
+2) Trinity on data: log
+
+To view the top few lines of the assembled transcript fasta file, you can click on the view panel (eye) in the output in history tab
+
+![figure 8](https://cloud.githubusercontent.com/assets/10853956/11134211/0e65d5fa-8969-11e5-8489-7b806ec3966f.jpg)
 
 ##### Abundance estimation using RSEM:
 This step uses the trinity assembly generated in the last step. Put this in the 'transcript_fasta' option and put the reads in the strand reads option.
