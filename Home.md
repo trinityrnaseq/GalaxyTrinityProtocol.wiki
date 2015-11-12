@@ -21,10 +21,9 @@ This should install the 'trinityrnaseq_protocol' in your local galaxy instance. 
 
 
 #### Trinity RNA-seq analysis:
-Go to your galaxy local host, you should see ‘trinityrnaseq_protocol’ there.
 
 ##### Upload the data:
-Under the Get data option> add the data using Upload file
+To analyze the data, first you have to upload the data. This can be done by going under the Get data option> add the data using Upload file. 
 
 ![Figure 2](https://github-cloud.s3.amazonaws.com/assets%2F10853956%2F10957985%2F788c1012-8337-11e5-9e7c-708ee73061a5.png)
 
