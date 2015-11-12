@@ -19,20 +19,20 @@ This should install the 'trinityrnaseq_protocol' in your local galaxy instance. 
 
 ![Figure 4](https://cloud.githubusercontent.com/assets/10853956/11125186/7a6d4ebe-8936-11e5-9754-6afa6417bde8.jpg)
 
-
 #### Trinity RNA-seq analysis:
 
 ##### Upload the data:
 To analyze the data, first you have to upload the data. This can be done by going under the Get data option> add the data using Upload file. 
 
-![Figure 2](https://github-cloud.s3.amazonaws.com/assets%2F10853956%2F10957985%2F788c1012-8337-11e5-9e7c-708ee73061a5.png)
+![Figure 5](https://github-cloud.s3.amazonaws.com/assets%2F10853956%2F10957985%2F788c1012-8337-11e5-9e7c-708ee73061a5.png)
 
 ##### Join the data:
 To generate a reference assembly that we can later use for analyzing differential expression, first combine the read data sets for the different conditions together into a single target for Trinity assembly.  Combine the left reads and the right reads of the paired ends separately like so:
 
-Under the ‘trinityrnaseq_protocol’ tool> use ‘Concatenate Datasets’ to join the datasets as follows:
-
+Under the ‘trinityrnaseq_protocol’ tool> use ‘Concatenate Datasets’ to join the datasets as shown below:
 Join Sp_ds.left.fq, Sp_hs.left.fq, Sp_log.left.fq, Sp_plat.left.fq, by hitting 'add new dataset' and then hitting execute.
+
+![Figure 5](https://cloud.githubusercontent.com/assets/10853956/11131297/08c213cc-8958-11e5-80bc-fd794f1aec2f.jpg)
 Do the same for Right datasets as well. 
 
 ##### De novo assembly of reads using Trinity:
