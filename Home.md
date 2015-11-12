@@ -13,9 +13,11 @@ Install the tool by clicking 'Install to Galaxy'.
 
 Put 'trinityrnaseq_protocol' in 'Add new tool panel selection'
 
+![Figure 3](https://cloud.githubusercontent.com/assets/10853956/11125040/c3b5054a-8935-11e5-8a81-3b5ae8260631.jpg)
 
+This should install the 'trinityrnaseq_protocol' in your local galaxy instance. You can see it in your galaxy instance with all the tools inside of this package.
 
-![figure 1] (https://camo.githubusercontent.com/74e3aaf59372a93fef38f80a212cac7e77c379b6/68747470733a2f2f6769746875622d636c6f75642e73332e616d617a6f6e6177732e636f6d2f6173736574732532463130383533393536253246313039353739303725324630313334303765302d383333372d313165352d383832382d6230646264343565383330342e6a7067)
+![Figure 4](https://cloud.githubusercontent.com/assets/10853956/11125186/7a6d4ebe-8936-11e5-9754-6afa6417bde8.jpg)
 
 
 #### Trinity RNA-seq analysis:
