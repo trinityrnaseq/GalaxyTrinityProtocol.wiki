@@ -33,6 +33,11 @@ Under the ‘trinityrnaseq_protocol’ tool> use ‘Concatenate Datasets’ to j
 Join Sp_ds.left.fq, Sp_hs.left.fq, Sp_log.left.fq, Sp_plat.left.fq, by hitting 'add new dataset' and then hitting execute.
 
 ![Figure 5](https://cloud.githubusercontent.com/assets/10853956/11131297/08c213cc-8958-11e5-80bc-fd794f1aec2f.jpg)
+
+Now, rename the file to All_left.fq by clicking the edit attribute (pencil) in the output dataset. 
+
+![figure 6](https://cloud.githubusercontent.com/assets/10853956/11131491/efd2c9c8-8958-11e5-875a-d55e5bd175a7.jpg) 
+
 Do the same for Right datasets as well. 
 
 ##### De novo assembly of reads using Trinity:
