@@ -54,11 +54,13 @@ To view the top few lines of the assembled transcript fasta file, you can click 
 ![figure 8](https://cloud.githubusercontent.com/assets/10853956/11134211/0e65d5fa-8969-11e5-8489-7b806ec3966f.jpg)
 
 ##### Abundance estimation using RSEM:
-This step uses the trinity assembly generated in the last step. Put this in the 'transcript_fasta' option and put the reads in the strand reads option.
+This step uses the trinity assembly generated in the last step 'Assembled transcripts' to generate the transcript quantification for genes and isoforms. In the step, use 'Assembled transcripts' in 'transcripts_fasta' option and use the left and right reads in the strand reads option.
 
-Once finished, RSEM will have generated two files: Gene counts and isoform counts. 
+Once finished, RSEM will have generated two files: Gene counts and isoform counts. Now, rename the file to  'RSEM_abundance_estimation_LeftRight_DS: Gene counts' by clicking the edit attribute (pencil) in the output in history tab.
 
-Run RSEM on each of the remaining three samples
+Run RSEM on each of the remaining three samples.
+
+![figure 9](https://cloud.githubusercontent.com/assets/10853956/11340955/5ef604fa-91ce-11e5-92bb-38f28ee5beb0.jpg)
 
 ##### Differential Expression Using EdgeR:
 To run edgeR and identify differentially expressed transcripts, we first need to combine the RSEM-computed isoform fragment counts into a matrix file like so:
