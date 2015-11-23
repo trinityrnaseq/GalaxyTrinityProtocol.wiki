@@ -69,17 +69,22 @@ This step will join the RSEM-computed gene or isoform fragment counts into a mat
 
 Execution of this will generate a counts matrix file with a name 'abundance_estimation_to_matrix: counts_matrix'. Rename the file to 'abundance estimation to matrix_DS_HS_log_Plat: Counts_matrix'
 
+Examine the contents by clicking the view panel.
+
 ##### Differential Expression Using EdgeR:
-To run edgeR and identify differentially expressed transcripts, we first need to combine the RSEM-computed isoform fragment counts into a matrix file like so:
+To run edgeR and identify differentially expressed transcripts, we need to use the 'abundance_estimation_to_matrix: counts_matrix' file in the 'Matrix of RNA-Seq fragment counts for transcripts per condition' input. Use 'Trinity_leftRight_Assembled transcripts' in 'Transcripts fasta file corresponding to matrix' input. We can keep the 'dispersion value' as such.
 
-![figure 10](https://cloud.githubusercontent.com/assets/10853956/11344099/5e978c9a-91dd-11e5-9780-eb14820b5d94.jpg)
+![figure 11](https://cloud.githubusercontent.com/assets/10853956/11344469/74ba85d4-91df-11e5-8833-e42b83ba8859.jpg)
 
-Now, we can run differential expression using EdgeR. This will generate a counts matrix file with a name 'abundance_estimation_to_matrix: counts_matrix'. Rename the file to 'abundance estimation to matrix_DS_HS_log_Plat: Counts_matrix'
+Now, we can run differential expression using EdgeR. This will generate a 'EdgeR_tar.gz' file containing volcano plots for the reads and .Rscripts for the next step of the analysis. 
 
-Examine the contents by clicking the download panel. This downloaded folder should contain both the MA and Volcano plots based on these data.
+Download 'EdgeR_tar.gz' file, which has 'EdgeR_results' folder containing the volcano plots. 
 
 ##### Extracting differentially expressed transcripts and generating heatmaps:
-Extract those differentially expressed (DE) transcripts that are at least 4-fold differentially expressed at a significance of <= 0.001 in any of the pairwise sample comparisons:
+This step will extract those differentially expressed (DE) transcripts that are at least 4-fold differentially expressed at a significance of <= 0.001 in any of the pairwise sample comparisons.
 
+Here, use 'EdgeR_tar.gz' file as a input to 'EdgeR tar gz file' and 'abundance estimation to matrix_DS_HS_log_Plat: Counts_matrix' file as a input to 'TMM Normalized FPKM matrix' option. Use 0.001 in 'P-value' option and 2 in 'C-value' option, as shown below: 
 
-This will generate four files, ‘matrix file’, ‘sample_correlation_matrix’, ‘sample_correlation_matrix_pdf’, and ‘heatmap’. To view them, click on the view panel.
+![Figure 12](https://cloud.githubusercontent.com/assets/10853956/11345593/13119758-91e6-11e5-813e-5d6c746faacb.jpg)
+
+This will generate four files, ‘matrix file’, ‘sample_correlation_matrix’, ‘sample_correlation_matrix_pdf’, and ‘heatmap’. To view them, click on the view panel, this will download the file into your local drive.
