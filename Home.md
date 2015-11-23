@@ -53,7 +53,7 @@ To view the top few lines of the assembled transcript fasta file, you can click 
 
 ![figure 8](https://cloud.githubusercontent.com/assets/10853956/11134211/0e65d5fa-8969-11e5-8489-7b806ec3966f.jpg)
 
-##### Abundance estimation using RSEM:
+##### RSEM abundance estimation:
 This step uses the trinity assembly generated in the last step 'Assembled transcripts' to generate the transcript quantification for genes and isoforms. In the step, use 'Assembled transcripts' in 'transcripts_fasta' option and use the left and right reads in the strand reads option.
 
 Once finished, RSEM will have generated two files: Gene counts and isoform counts. Now, rename the file to  'RSEM_abundance_estimation_LeftRight_DS: Gene counts' by clicking the edit attribute (pencil) in the output in history tab.
@@ -62,10 +62,19 @@ Run RSEM on each of the remaining three samples.
 
 ![figure 9](https://cloud.githubusercontent.com/assets/10853956/11340955/5ef604fa-91ce-11e5-92bb-38f28ee5beb0.jpg)
 
+##### Abundance Estimation to Matrix:
+This step will join the RSEM-computed gene or isoform fragment counts into a matrix file, which will be used to run edgeR and identify differentially expressed transcripts in next few steps. We can join the RSEM-computed genes like so:
+
+![figure 10](https://cloud.githubusercontent.com/assets/10853956/11344099/5e978c9a-91dd-11e5-9780-eb14820b5d94.jpg)
+
+Execution of this will generate a counts matrix file with a name 'abundance_estimation_to_matrix: counts_matrix'. Rename the file to 'abundance estimation to matrix_DS_HS_log_Plat: Counts_matrix'
+
 ##### Differential Expression Using EdgeR:
 To run edgeR and identify differentially expressed transcripts, we first need to combine the RSEM-computed isoform fragment counts into a matrix file like so:
 
-Now, we can run differential expression using EdgeR:
+![figure 10](https://cloud.githubusercontent.com/assets/10853956/11344099/5e978c9a-91dd-11e5-9780-eb14820b5d94.jpg)
+
+Now, we can run differential expression using EdgeR. This will generate a counts matrix file with a name 'abundance_estimation_to_matrix: counts_matrix'. Rename the file to 'abundance estimation to matrix_DS_HS_log_Plat: Counts_matrix'
 
 Examine the contents by clicking the download panel. This downloaded folder should contain both the MA and Volcano plots based on these data.
 
