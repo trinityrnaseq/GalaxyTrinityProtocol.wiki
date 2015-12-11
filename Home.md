@@ -5,7 +5,7 @@ Here we have put together the stepwise protocol for trinity RNA-seq analysis in 
 #### To install the tool in local galaxy:
 Go to your local galaxy instance (or https://toolshed.g2.bx.psu.edu/) and log in as the admin. Under the 'Tool sheds' option on the right side, click on the 'Search and browse tool sheds' and search for ‘trinityrnaseq_protocol’. 
 
-![Figure 1](https://cloud.githubusercontent.com/assets/10853956/11124829/e1af55b0-8934-11e5-9289-05f18b2aec20.jpg)
+![Figure 1](https://raw.githubusercontent.com/wiki/trinityrnaseq/GalaxyTrinityProtocol/images/figure0.jpg)
 
 Install the tool by clicking 'Install to Galaxy'.
 
