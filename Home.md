@@ -49,8 +49,6 @@ This will generate two files:
 
 To view the top few lines of the assembled transcript fasta file, you can click on the view panel (eye) in the output in history tab
 
-![figure 9_view_results](https://raw.githubusercontent.com/wiki/trinityrnaseq/GalaxyTrinityProtocol/images/trinity_results.jpg)
-
 ##### RSEM abundance estimation:
 This step uses the trinity assembly generated in the last step 'Assembled transcripts' to generate transcript quantification for genes and isoforms. Use 'Assembled transcripts' as 'transcripts_fasta' & left and right reads as strand reads.
 
