@@ -36,8 +36,6 @@ Join Sp_ds.left.fq, Sp_hs.left.fq, Sp_log.left.fq, Sp_plat.left.fq, by clicking 
 
 Now, rename the file to All_left.fq by clicking the edit attribute (pencil) in the output in history tab. 
 
-![figure 7_renaming](https://raw.githubusercontent.com/wiki/trinityrnaseq/GalaxyTrinityProtocol/images/renaming.jpg) 
-
 Do the same for Right datasets as well. 
 
 ##### De novo assembly of reads using Trinity:
